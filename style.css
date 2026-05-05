@@ -1,0 +1,48 @@
+/* Estilo do corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0; /* Tom suave, acolhedor */
+    color: #333333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: #b22222; /* Vermelho escuro */
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+h2 {
+    color: #d2691e; /* Chocolate escuro */
+    margin-bottom: 20px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+}
+
+/* Versículo */
+blockquote {
+    font-style: italic;
+    background-color: #fff0f5; /* Fundo lilás suave */
+    padding: 15px 20px;
+    border-left: 5px solid #b22222;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* Imagem */
+img {
+    border-radius: 10px;
+    border: 3px solid #d2691e;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
